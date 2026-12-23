@@ -1,6 +1,6 @@
 cask "vchewing" do
-  version "5.2.1"
-  sha256 "ceca095644c85c9b351c7bee909b2c086d0b8cbf77ae533691b68a6fa36e4b00"
+  version "5.2.2"
+  sha256 "28ef8a29f4bb1b97bdc87b905f745dd65c3122b69385593d85c0c7ee6ff0ef0d"
 
   url "https://gitee.com/vChewing/vChewing-macOS/releases/download/#{version}/vChewing-macOS-#{version}-signed.pkg"
   name "vChewing (唯音輸入法)"
